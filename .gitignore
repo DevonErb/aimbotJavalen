@@ -1,0 +1,5 @@
+bin/
+obj/
+
+# Scenes are regenerated with `dotnet run -- --generate --out data/scenes`
+data/scenes/
