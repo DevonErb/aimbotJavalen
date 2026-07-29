@@ -1,4 +1,4 @@
-# Project 10 — Final Project: Evolutionary Target Acquisition and Trajectory Planning
+# Project 10 — Final Project: Evolutionary Computing Target Acquisition and Trajectory Planning
 
 | | |
 |---|---|
